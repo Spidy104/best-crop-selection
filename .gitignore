@@ -1,0 +1,36 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+
+# Model artifacts (large, not needed on GitHub)
+*.joblib
+*.pkl
+*.pth
+
+# Feature importance / intermediate CSVs
+*_feature_importances.csv
+
+# Word docs or misc temp files
+*.docx
+*.doc
+*.tmp
+
+
+# IDE configs
+.vscode/
+.idea/
