@@ -30,6 +30,7 @@ env/
 *.doc
 *.tmp
 
+crop_net_architecture
 
 # IDE configs
 .vscode/
